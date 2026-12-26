@@ -57,6 +57,9 @@ class TestCreateOfficeDocument(unittest.TestCase):
                 editor, 'get_wopi_url',
                 return_value='https://tryton.example.com'), patch.object(
                 wopi_attachment, 'is_editable_filename', return_value=True):
+            action = config.get_proxy('ir.attachment').open([existing.id], config.context)
+            self.assertEqual(action['type'], 'ir.action.url')
+            self.assertIn('/wopi/open/ir.attachment/', action['url'])
             wizard = Wizard(
                 'office.document.create', [existing], config=config)
             wizard.form.template = editable_template
