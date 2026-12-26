@@ -66,9 +66,10 @@ HMAC-signed capability for exactly that binary field; the browser user never
 supplies credentials to Collabora.
 
 The reusable `wopi.editor.get_editor_url()` function returns this
-launch URL.  The module also adds an `Open` button to `ir.attachment`; it
-returns an `ir.action.url`, which clients open in a new browser tab, and is
-shown only for editable formats published by the configured office server.
+launch URL. With the office module installed, WOPI extends its Open
+button on attachments. Text, PDFs and supported images open in document
+tabs. For other editable formats advertised by the configured office
+server the button returns an ir.action.url for the online editor.
 
 The host implements CheckFileInfo, GetFile, PutFile, DeleteFile, RenameFile
 (where applicable), Lock, GetLock, RefreshLock, Unlock and UnlockAndRelock.
