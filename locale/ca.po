@@ -1,0 +1,39 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:ir.attachment,office_url:"
+msgid "Open"
+msgstr "Obert"
+
+msgctxt "field:wopi.lease,expires_at:"
+msgid "Expires At"
+msgstr "Data i hora de caducitat"
+
+msgctxt "field:wopi.lease,token_id:"
+msgid "Token ID"
+msgstr "Identificador del testimoni"
+
+msgctxt "field:wopi.lock,expires_at:"
+msgid "Expires At"
+msgstr "Data i hora de caducitat"
+
+msgctxt "field:wopi.lock,file_id:"
+msgid "File ID"
+msgstr "Identificador del fitxer"
+
+msgctxt "field:wopi.lock,value:"
+msgid "Value"
+msgstr "Valor"
+
+msgctxt "model:ir.action,name:action_open_office_document"
+msgid "Open in online office"
+msgstr "Obre a l'oficina en línia"
+
+msgctxt "model:wopi.lease,string:"
+msgid "Wopi Lease"
+msgstr "Reserva WOPI"
+
+msgctxt "model:wopi.lock,string:"
+msgid "Wopi Lock"
+msgstr "Bloqueig WOPI"
